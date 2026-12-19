@@ -1,0 +1,6 @@
+{
+  "name": "Connectly",
+  "description": "Connect. Share. Discover. A modern mini social media platform for publishing posts, following creators, liking content, and having thoughtful conversations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
